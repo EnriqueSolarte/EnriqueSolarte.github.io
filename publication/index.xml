@@ -6,8 +6,15 @@
     <description>Recent content in Publications on </description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 01 Feb 2024 00:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 05 Jul 2026 00:00:00 +0100</lastBuildDate>
     <atom:link href="https://enriquesolarte.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seeing Once is Enough? Online Geometry-Aware Token Pruning for 3D Question Answering</title>
+      <link>https://enriquesolarte.github.io/publication/2026_seeing_once/</link>
+      <pubDate>Sun, 05 Jul 2026 00:00:00 +0100</pubDate>
+      <guid>https://enriquesolarte.github.io/publication/2026_seeing_once/</guid>
+      <description></description>
+    </item>
     <item>
       <title>iFusion: Inverting Diffusion for Pose-Free Reconstruction from Sparse Views</title>
       <link>https://enriquesolarte.github.io/publication/2024_ifusion/</link>
